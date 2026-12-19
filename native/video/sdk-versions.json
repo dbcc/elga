@@ -1,0 +1,30 @@
+{
+  "dlss_sdk": {
+    "version": "310.9.16",
+    "download": "https://github.com/NVIDIA/DLSS/tree/v310.9.16",
+    "header": "include/nvsdk_ngx_helpers_dlssg_d3d.h",
+    "runtime": [
+      "lib/Windows_x86_64/rel/nvngx_dlss.dll",
+      "lib/Windows_x86_64/rel/nvngx_dlssg.dll"
+    ]
+  },
+  "optical_flow_sdk": {
+    "version": "5.0.7",
+    "download": "https://developer.nvidia.com/downloads/designworks/optical-flow-sdk/secure/5.0/optical_flow_sdk_5.0.7.zip/",
+    "header": "NvOFInterface/nvOpticalFlowD3D12.h",
+    "runtime": "nvofapi64.dll, installed with the NVIDIA driver"
+  },
+  "video_effects_sdk": {
+    "version": "1.3.0.0",
+    "download": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/maxine/collections/maxine_vfx_sdk",
+    "feature": "nvvfxvideoframegeneration 1.3.0.0 (install_feature.ps1, NGC API key)",
+    "header": "features/nvvfxvideoframegeneration/include/nvVFXVideoFrameGeneration.h",
+    "runtime": [
+      "bin/NVVideoEffects.dll",
+      "bin/NVCVImage.dll",
+      "bin/cudart64_12.dll",
+      "features/nvvfxvideoframegeneration/bin/nvVFXVideoFrameGeneration.dll"
+    ],
+    "build_header": "cuda.h from the CUDA Toolkit (CUDA_PATH); the driver's nvcuda.dll at run time"
+  }
+}
